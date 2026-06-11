@@ -1,0 +1,6 @@
+{
+  "name": "Creators Hub Portfolio",
+  "description": "An editorial-grade luxury portfolio and business studio by Mehul Gupta for premium photography, cinematography, and podcast rentals. Powered by a dark cinematic studio aesthetic, dynamic custom estimators, and rapid bookings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
